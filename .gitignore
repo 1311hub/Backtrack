@@ -1,0 +1,25 @@
+# Compiled artifacts and build outputs
+target/
+out/
+bin/
+*.class
+*.jar
+*.war
+
+# Downloaded test runner tools
+.tools/
+
+# Local BACKTRACK test repositories
+.backtrack/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
